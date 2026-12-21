@@ -26,17 +26,11 @@ export default function AboutMe() {
               </a>
             </div>
           </div>
-          <div className="about-me-area-pg">
-            <p>
-              Dedicated self-taught Front-End developer. Continuously building
-              projects that are responsive, performant and accessible. Looking
-              forward to collaborating and solving problems as a team.
-            </p>
-            <p>
-              I built this site without jQuery and made sure the JavaScript and
-              SVGs worked in Internet Explorer 11 and Microsoft Edge (EdgeHTML).
-            </p>
-          </div>
+          <p className="about-me-area-pg">
+            Dedicated self-taught Front-End developer. Continuously building
+            projects that are responsive, performant and accessible. Looking
+            forward to collaborating and solving problems as a team.
+          </p>
         </div>
         <div className="about-me-background">
           <HeroTriangles></HeroTriangles>

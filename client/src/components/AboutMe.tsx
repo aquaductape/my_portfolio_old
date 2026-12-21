@@ -21,16 +21,22 @@ export default function AboutMe() {
             <p className="contact-item contact-phone">(323) 637-1232</p>
 
             <div className="contact-item">
-              <a className="contact-email" href="mailto:name@email.com">
+              <a className="contact-email" href="mailto:caleb1taylor2@gmail.com">
                 caleb1taylor2@gmail.com
               </a>
             </div>
           </div>
-          <p className="about-me-area-pg">
-            Dedicated self-taught Front-End developer. Continuously building
-            projects that are responsive, performant and accessible. Looking
-            forward to collaborating and solving problems as a team.
-          </p>
+          <div className="about-me-area-pg">
+            <p>
+              Dedicated self-taught Front-End developer. Continuously building
+              projects that are responsive, performant and accessible. Looking
+              forward to collaborating and solving problems as a team.
+            </p>
+            <p>
+              I built this site without jQuery and made sure the JavaScript and
+              SVGs worked in Internet Explorer 11 and Microsoft Edge (EdgeHTML).
+            </p>
+          </div>
         </div>
         <div className="about-me-background">
           <HeroTriangles></HeroTriangles>

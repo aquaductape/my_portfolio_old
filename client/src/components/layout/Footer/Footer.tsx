@@ -12,7 +12,7 @@ export default function Footer() {
     <footer className="pfooter">
       <div className="pfooter-contact">
         <div className="pfooter-contact-item pfooter-email">
-          <a href="mailto:name@email.com">caleb1taylor2@gmail.com</a>
+          <a href="mailto:caleb1taylor2@gmail.com">caleb1taylor2@gmail.com</a>
         </div>
         <div className="pfooter-contact-item">
           <a

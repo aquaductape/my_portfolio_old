@@ -1,6 +1,12 @@
 import cssVars from "css-vars-ponyfill";
 import { theme, ISettings } from "../models/index";
 
+// Project sites on github.io share one origin.
+const prefix = process.env.REACT_APP_ARCHIVE === "true" ? "my_portfolio_old:" : "";
+export const themeKey = prefix + "theme";
+const navVisibleKey = prefix + "navVisible";
+const navRelativeKey = prefix + "navRelative";
+
 const settingsConfig: ISettings = {
   darkMode: false,
   hideHeader: true,
@@ -50,10 +56,10 @@ export const setTheme = (theme: string) => {
   const { darkTheme, lightTheme } = settingsConfig;
   try {
     if (theme === "dark") {
-      localStorage.setItem("theme", "dark");
+      localStorage.setItem(themeKey, "dark");
       changeTheme(darkTheme);
     } else {
-      localStorage.setItem("theme", "light");
+      localStorage.setItem(themeKey, "light");
       changeTheme(lightTheme);
     }
   } catch (err) {
@@ -63,7 +69,7 @@ export const setTheme = (theme: string) => {
 
 export const isNavVisible = (): boolean => {
   try {
-    const item = localStorage.getItem("navVisible") || "true";
+    const item = localStorage.getItem(navVisibleKey) || "true";
     return item === "true";
   } catch (err) {
     console.log(err);
@@ -73,7 +79,7 @@ export const isNavVisible = (): boolean => {
 
 export const isNavTop = (): boolean => {
   try {
-    const item = localStorage.getItem("navRelative") || "false";
+    const item = localStorage.getItem(navRelativeKey) || "false";
 
     return item === "true";
   } catch (err) {
@@ -84,7 +90,7 @@ export const isNavTop = (): boolean => {
 
 export const setNavRelative = (isRelative: boolean): void => {
   try {
-    localStorage.setItem("navRelative", isRelative.toString());
+    localStorage.setItem(navRelativeKey, isRelative.toString());
   } catch (err) {
     console.log(err);
   }
@@ -92,7 +98,7 @@ export const setNavRelative = (isRelative: boolean): void => {
 
 export const setNavVisible = (isVisible: boolean): void => {
   try {
-    localStorage.setItem("navVisible", isVisible.toString());
+    localStorage.setItem(navVisibleKey, isVisible.toString());
   } catch (err) {
     console.log(err);
   }

@@ -6,6 +6,8 @@
     "server": "npm run server --prefix server",
     "client": "npm start --prefix client",
     "client-build": "npm run build --prefix client",
+    "build:pages": "PUBLIC_URL=/my_portfolio_old REACT_APP_ARCHIVE=true NODE_OPTIONS=--openssl-legacy-provider npm run client-build",
+    "postbuild:pages": "cd client/build && rm -f service-worker.js precache-manifest.*.js asset-manifest.json && touch .nojekyll",
     "netlify": "netlify deploy",
     "netlify-prod": "netlify deploy --prod",
     "deploy": "npm run client-build && npm run netlify",

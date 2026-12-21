@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 
 import { ISettingsReactComponent } from "../../../models/index";
+import { themeKey } from "../../../utils/settings";
 import Checkbox from "./Checkbox";
 
 export default function Settings({
@@ -13,7 +14,7 @@ export default function Settings({
   const isDarkMode = (): boolean => {
     let item: string | null = "light";
     try {
-      item = localStorage.getItem("theme");
+      item = localStorage.getItem(themeKey);
     } catch (err) {
       console.log(err);
     }
